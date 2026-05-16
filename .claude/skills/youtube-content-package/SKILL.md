@@ -61,7 +61,7 @@ Get-Content "OUTPUT_PATH" -Tail 1
 Get presigned URL:
 ```bash
 curl -s -X POST "https://getlate.dev/api/v1/media/presign" \
-  -H "Authorization: Bearer sk_7e0b73779f132c45094e7c87841bf8582ad3fd0b6204c92b977ffc6303a7d724" \
+  -H "Authorization: Bearer $LATE_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{"filename": "video-name.mp4", "contentType": "video/mp4"}'
 ```
@@ -256,14 +256,14 @@ Use AskUserQuestion to confirm: "Ready to post this to YouTube?"
 
 ```bash
 curl -s -X POST "https://getlate.dev/api/v1/posts" \
-  -H "Authorization: Bearer sk_7e0b73779f132c45094e7c87841bf8582ad3fd0b6204c92b977ffc6303a7d724" \
+  -H "Authorization: Bearer $LATE_API_KEY" \
   -H "Content-Type: application/json" \
   -d '{
     "content": "[DESCRIPTION]",
     "mediaItems": [{"url": "[VIDEO_URL]", "type": "video"}],
     "platforms": [{
       "platform": "youtube",
-      "accountId": "6978050f77637c5c857c82e9",
+      "accountId": "YOUR_YOUTUBE_ACCOUNT_ID",
       "platformSpecificData": {
         "title": "[VIDEO_TITLE]",
         "visibility": "public",
@@ -358,25 +358,24 @@ This enables analytics tracking via the `content-analytics` skill.
 
 ### Late API
 ```
-API Key: sk_7e0b73779f132c45094e7c87841bf8582ad3fd0b6204c92b977ffc6303a7d724
-YouTube Account ID: 6978050f77637c5c857c82e9
+API Key: $LATE_API_KEY (from .env)
+YouTube Account ID: YOUR_YOUTUBE_ACCOUNT_ID
 ```
 
 ### Social Links
 ```
-Subscribe: https://www.youtube.com/@enriquemarq-0
-LinkedIn: https://www.linkedin.com/in/enrique-marq-756191319/
-Instagram: https://www.instagram.com/kikefuturo_/
+Subscribe: https://www.youtube.com/@promptframeAi
+Instagram: https://www.instagram.com/promptframeAi
+TikTok: https://www.tiktok.com/@promptframe
 ```
 
 ### Branding Colors
-- **Personal brand (thumbnails):** Orange `#F97316`
-- **IX System logo:** Mint green `#4ADE80` on black `#000000`
+- **Prompt Frame brand (thumbnails):** To be defined
 - **Text:** Black `#000000` on white, or white `#FFFFFF` on dark
 
 ### Lead Magnet (current)
 ```
-https://infinitxai.com/free/dfy-campaign-builder
+(Add your lead magnet URL here when ready)
 ```
 
 ### Description Style Rules
@@ -430,9 +429,9 @@ In this video, I show you exactly how to create a fully automated AI sales campa
 
 
 My Links:
-Subscribe: https://www.youtube.com/@enriquemarq-0
-LinkedIn: https://www.linkedin.com/in/enrique-marq-756191319/
-Instagram: https://www.instagram.com/kikefuturo_/
+Subscribe: https://www.youtube.com/@promptframeAi
+Instagram: https://www.instagram.com/promptframeAi
+TikTok: https://www.tiktok.com/@promptframe
 
 
 Timestamps:
