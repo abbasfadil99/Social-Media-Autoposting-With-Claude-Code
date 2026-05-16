@@ -263,7 +263,7 @@ curl -s -X POST "https://getlate.dev/api/v1/posts" \
     "mediaItems": [{"url": "[VIDEO_URL]", "type": "video"}],
     "platforms": [{
       "platform": "youtube",
-      "accountId": "YOUR_YOUTUBE_ACCOUNT_ID",
+      "accountId": "690ceddcef0527b8b3cfe73f",
       "platformSpecificData": {
         "title": "[VIDEO_TITLE]",
         "visibility": "public",
@@ -359,7 +359,12 @@ This enables analytics tracking via the `content-analytics` skill.
 ### Late API
 ```
 API Key: $LATE_API_KEY (from .env)
-YouTube Account ID: YOUR_YOUTUBE_ACCOUNT_ID
+YouTube Account ID: 690ceddcef0527b8b3cfe73f
+Instagram Account ID: 690ced65ef0527b8b3cfe73a
+TikTok Account ID: 6a08b81b5e333c05297f6910
+Twitter/X Account ID: 690cedc4ef0527b8b3cfe73e
+Threads Account ID: 690cedf2ef0527b8b3cfe742
+Telegram Account ID: 6a08b8b65e333c05297f6ddd
 ```
 
 ### Social Links

@@ -25,11 +25,12 @@ Post and schedule content to social media platforms using Late API and MCP tools
 **Prompt Frame profile** — use `LATE_API_KEY`
 | Platform | Username | Account ID |
 |----------|----------|------------|
-| YouTube | @promptframeAi | `YOUR_YOUTUBE_ACCOUNT_ID` |
-| Instagram | @promptframeAi | `YOUR_INSTAGRAM_ACCOUNT_ID` |
-| TikTok | @promptframe | `YOUR_TIKTOK_ACCOUNT_ID` |
-
-> **Note:** Run `mcp__late__accounts_list` after connecting your accounts to get the real Account IDs, then update this file.
+| YouTube | @promptframeai | `690ceddcef0527b8b3cfe73f` |
+| Instagram | @promptframeai | `690ced65ef0527b8b3cfe73a` |
+| TikTok | @promptframe | `6a08b81b5e333c05297f6910` |
+| Twitter/X | @promptframeAi | `690cedc4ef0527b8b3cfe73e` |
+| Threads | @promptframeai | `690cedf2ef0527b8b3cfe742` |
+| Telegram | @promptframeAi | `6a08b8b65e333c05297f6ddd` |
 
 ---
 

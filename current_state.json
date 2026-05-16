@@ -3,11 +3,9 @@
   "brand": "Prompt Frame",
   "last_session": "sessions/session-2026-05-16-setup.md",
   "pending_tasks": [
-    "Create .env file with LATE_API_KEY, KIE_AI_API_KEY, ELEVENLABS_API_KEY",
-    "Connect YouTube (@promptframeAi), Instagram (@promptframeAi), TikTok (@promptframe) to Late/Zernio",
-    "Run mcp__late__accounts_list to get real Account IDs and update late-social-media skill",
+    "Add KIE_AI_API_KEY and ELEVENLABS_API_KEY to .env when ready",
     "Test a real post end-to-end (text post to Instagram or TikTok)",
     "Upload Prompt Frame logo to public/prompt-frame-logo.png"
   ],
-  "system_status": "configured — API keys pending"
+  "system_status": "ready — LATE_API_KEY set, all 6 account IDs configured"
 }
