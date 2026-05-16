@@ -32,7 +32,7 @@ The complete AI-powered content creation and distribution system. Create, edit, 
 4. **Confirm titles** before posting to YouTube.
 5. **Use the Late REST API** (curl) for posts that need platform-specific features.
 6. **Use Late MCP tools** for simple single-platform posts.
-7. **Voice DNA is mandatory.** Before writing ANY social media post, caption, description, script, or written content, load the `voice-dna` skill. All written output must match Eric's voice — direct, warm, practical, British English, never corporate or salesy. See `.claude/skills/voice-dna/SKILL.md` for the full profile.
+7. **Voice DNA is mandatory.** Before writing ANY social media post, caption, description, script, or written content, load the `voice-dna` skill. All written output must match Abbas's voice — direct, clear, practical, Arabic/English, never corporate or salesy. See `.claude/skills/voice-dna/SKILL.md` for the full profile.
 
 ## Session Commands
 
@@ -128,7 +128,7 @@ python -m clip_extractor batch --video source.mp4 --clips defs.json --output cli
 ### ElevenLabs (Voiceover for Remotion videos)
 - **Base URL:** `https://api.elevenlabs.io/v1`
 - **API Key:** `$ELEVENLABS_API_KEY` (from .env)
-- **Voice ID:** `$ELEVENLABS_VOICE_ID` (from .env) — Eric's cloned voice
+- **Voice ID:** `$ELEVENLABS_VOICE_ID` (from .env) — Abbas's cloned voice
 - **Generate audio:** `POST /text-to-speech/{voice_id}`
 - **Recommended model:** `eleven_multilingual_v2`
 - **Output format:** `mp3_44100_128` — save to `output/audio/` before passing to Remotion
@@ -136,10 +136,10 @@ python -m clip_extractor batch --video source.mp4 --clips defs.json --output cli
 
 ## Brand Assets
 
-### AI Vision Consulting Logo
-- **File:** `public/ai-vision-logo.png`
-- **Usage:** `<Img src={staticFile('ai-vision-logo.png')} />`
-- **RULE:** Every Remotion video must end with a 2-3 second logo CTA outro. Logo springs in, website URL fades in beneath it. See `.claude/skills/video-editing/SKILL.md` — "Logo CTA Outro" section for the full implementation.
+### Prompt Frame Logo
+- **File:** `public/prompt-frame-logo.png`
+- **Usage:** `<Img src={staticFile('prompt-frame-logo.png')} />`
+- **RULE:** Every Remotion video must end with a 2-3 second logo CTA outro. Logo springs in, channel name fades in beneath it. See `.claude/skills/video-editing/SKILL.md` — "Logo CTA Outro" section for the full implementation.
 
 ### Platform Logos (`public/logos/`)
 x.svg, instagram.svg, linkedin.svg, tiktok.svg, youtube.svg, facebook.svg, threads.svg, bluesky.svg, pinterest.svg, reddit.svg, snapchat.svg, telegram.svg, googlebusiness.svg

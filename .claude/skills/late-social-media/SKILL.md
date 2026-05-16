@@ -14,26 +14,23 @@ Post and schedule content to social media platforms using Late API and MCP tools
 
 ## Configuration
 
-### API Keys (two Zernio workspaces)
+### API Key
 
 | Profile | API Key | Platforms |
 |---------|---------|-----------|
-| Eric Nwankwo | `$ZERNIO_API_KEY_ERIC` (from .env) | Facebook, YouTube |
-| AI Vision Consulting | `$ZERNIO_API_KEY_AIVISION` (from .env) | Instagram, TikTok |
+| Abbas Fadil — Prompt Frame | `$LATE_API_KEY` (from .env) | YouTube, Instagram, TikTok |
 
 ### Connected Accounts
 
-**Eric Nwankwo profile** — use `ZERNIO_API_KEY_ERIC`
+**Prompt Frame profile** — use `LATE_API_KEY`
 | Platform | Username | Account ID |
 |----------|----------|------------|
-| YouTube | @ericexplainsai | `69c75bf86cb7b8cf4ca792a3` |
-| Facebook | AI Vision Consulting (page) | `69c75bec6cb7b8cf4ca79296` |
-
-**AI Vision Consulting profile** — use `ZERNIO_API_KEY_AIVISION`
-| Platform | Username | Account ID |
-|----------|----------|------------|
-| Instagram | @aivisionconsulting | `69c75c896cb7b8cf4ca793bd` |
-| TikTok | @aivisionconsultingltd | `69c75c7e6cb7b8cf4ca793a8` |
+| YouTube | @promptframeai | `690ceddcef0527b8b3cfe73f` |
+| Instagram | @promptframeai | `690ced65ef0527b8b3cfe73a` |
+| TikTok | @promptframe | `6a08b81b5e333c05297f6910` |
+| Twitter/X | @promptframeAi | `690cedc4ef0527b8b3cfe73e` |
+| Threads | @promptframeai | `690cedf2ef0527b8b3cfe742` |
+| Telegram | @promptframeAi | `6a08b8b65e333c05297f6ddd` |
 
 ---
 

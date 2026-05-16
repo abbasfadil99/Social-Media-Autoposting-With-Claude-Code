@@ -53,19 +53,17 @@ This transcript drives ALL content creation. Do not write generic descriptions.
 
 ## Step 2: Confirm Profile
 
-Ask the user which profile/platform to post to. Use the correct API key per profile.
+Use the single Prompt Frame profile. Use `LATE_API_KEY` for all platforms.
 
-**Eric Nwankwo accounts** — API key: `ZERNIO_API_KEY_ERIC`
+**Prompt Frame accounts** — API key: `LATE_API_KEY`
 | Platform | Username | Account ID |
 |----------|----------|------------|
-| YouTube | @ericexplainsai | `69c75bf86cb7b8cf4ca792a3` |
-| Facebook | AI Vision Consulting (page) | `69c75bec6cb7b8cf4ca79296` |
-
-**AI Vision Consulting accounts** — API key: `ZERNIO_API_KEY_AIVISION`
-| Platform | Username | Account ID |
-|----------|----------|------------|
-| Instagram | @aivisionconsulting | `69c75c896cb7b8cf4ca793bd` |
-| TikTok | @aivisionconsultingltd | `69c75c7e6cb7b8cf4ca793a8` |
+| YouTube | @promptframeai | `690ceddcef0527b8b3cfe73f` |
+| Instagram | @promptframeai | `690ced65ef0527b8b3cfe73a` |
+| TikTok | @promptframe | `6a08b81b5e333c05297f6910` |
+| Twitter/X | @promptframeAi | `690cedc4ef0527b8b3cfe73e` |
+| Threads | @promptframeai | `690cedf2ef0527b8b3cfe742` |
+| Telegram | @promptframeAi | `6a08b8b65e333c05297f6ddd` |
 
 **Always verify with `mcp__late__accounts_list` before posting.**
 
@@ -95,9 +93,9 @@ Ask the user which profile/platform to post to. Use the correct API key per prof
 [CTA — use the exact CTA mentioned in the video, e.g., "Link in bio to try the IX system free"]
 
 My Links:
-Subscribe: https://www.youtube.com/@enriquemarq-0
-LinkedIn: https://www.linkedin.com/in/enrique-marq-756191319/
-Instagram: https://www.instagram.com/kikefuturo_/
+Subscribe: https://www.youtube.com/@promptframeAi
+Instagram: https://www.instagram.com/promptframeAi
+TikTok: https://www.tiktok.com/@promptframe
 
 #Hashtag1 #Hashtag2 #Hashtag3
 ```
@@ -374,9 +372,9 @@ Companies fixing all three are booking 20-30 meetings per week with multi-channe
 Try the IX system free — link in bio.
 
 My Links:
-Subscribe: https://www.youtube.com/@enriquemarq-0
-LinkedIn: https://www.linkedin.com/in/enrique-marq-756191319/
-Instagram: https://www.instagram.com/kikefuturo_/
+Subscribe: https://www.youtube.com/@promptframeAi
+Instagram: https://www.instagram.com/promptframeAi
+TikTok: https://www.tiktok.com/@promptframe
 
 #ColdOutreach #B2BSales #AIAgents
 
@@ -411,11 +409,10 @@ video_cover_timestamp_ms: 3000
 
 ---
 
-## Social Links (Eric Nwankwo / AI Vision Consulting)
+## Social Links (Abbas Fadil / Prompt Frame)
 
 ```
-YouTube: https://www.youtube.com/@ericexplainsai
-Instagram: https://www.instagram.com/aivisionconsulting
-TikTok: https://www.tiktok.com/@aivisionconsultingltd
-Facebook: https://facebook.com/1039260889266180
+YouTube: https://www.youtube.com/@promptframeAi
+Instagram: https://www.instagram.com/promptframeAi
+TikTok: https://www.tiktok.com/@promptframe
 ```
